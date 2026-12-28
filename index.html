@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Uyun &amp; Sendi</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SAMPUL DEPAN (COVER) -->
+    <div id="cover" class="cover" role="dialog" aria-label="Sampul Undangan Pernikahan">
+        <div class="cover-overlay"></div>
+        <div class="cover-content">
+            <p class="subtitle">The Wedding Of</p>
+            <h1 class="couple-title">Uyun &amp; Sendi</h1>
+            <p class="wedding-date">21 . 01 . 2027</p>
+
+            <div class="guest-box">
+                <p class="guest-label">Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+                <p id="guest-name" class="guest-name">Tamu Undangan</p>
+            </div>
+
+            <button type="button" id="btn-open" class="btn-gold">Buka Undangan</button>
+        </div>
+    </div>
+
+    <!-- MUSIK LATAR -->
+    <audio id="bg-music" loop preload="auto">
+        <source src="Christina Perri - A Thousand Years [Official Music Video] - Christina Perri.mp3" type="audio/mpeg">
+    </audio>
+
+    <button type="button" id="music-toggle" class="music-btn hidden" aria-label="Putar atau jeda musik">
+        ♫ Musik: On
+    </button>
+
+    <!-- KONTEN UTAMA UNDANGAN -->
+    <main id="main-content" class="main-content hidden">
+
+        <!-- HERO SECTION -->
+        <section class="hero reveal">
+            <div class="hero-overlay"></div>
+            <div class="hero-inner">
+                <p class="subtitle">We Are Getting Married</p>
+                <h1 class="couple-title large">Uyun &amp; Sendi</h1>
+                <p class="hero-date">Kamis, 21 Januari 2027</p>
+
+                <!-- Countdown -->
+                <div class="countdown" id="countdown" aria-label="Hitung mundur acara">
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <small>Hari</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <small>Jam</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <small>Menit</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <small>Detik</small>
+                    </div>
+                </div>
+
+                <a
+                    href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Uyun+%26+Sendi&dates=20270121T030000Z/20270121T070000Z&details=Akad+Nikah+Nazir+Wan+Uyun+%26+Sendi+Tridayanti&location=Banjarsari,+Kebunan,+RT+01+RW+02,+selatan+SD+N+1+Banjarsari"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-outline"
+                >
+                    Simpan ke Kalender
+                </a>
+            </div>
+        </section>
+
+        <!-- PEMBUKA & MEMPELAI -->
+        <section class="section couple-section reveal">
+            <div class="container">
+                <p class="salam">Assalamu'alaikum Wr. Wb.</p>
+                <p class="intro-text">
+                    Merupakan suatu kehormatan dan kebahagiaan bagi kami, apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kedua mempelai:
+                </p>
+
+                <div class="couple-grid">
+                    <div class="couple-card">
+                        <h2 class="bride-groom-name">Nazir Wan Uyun</h2>
+                        <p class="parents">
+                            Putra Pertama dari<br>
+                            <strong>Bpk. Slamet Martoyo</strong> &amp; <strong>Ibu Murni</strong>
+                        </p>
+                    </div>
+
+                    <div class="ampersand" aria-hidden="true">&amp;</div>
+
+                    <div class="couple-card">
+                        <h2 class="bride-groom-name">Sendi Tridayanti</h2>
+                        <p class="parents">
+                            Putri Pertama dari<br>
+                            <strong>Bpk. Ardiyanto</strong> &amp; <strong>Alm. Ibu Saryi</strong>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DETAIL ACARA & LOKASI -->
+        <section class="section event-section reveal">
+            <div class="container">
+                <h2 class="section-title">Rangkaian Acara</h2>
+
+                <div class="event-card">
+                    <div class="event-item">
+                        <h3>Hari &amp; Tanggal</h3>
+                        <p>Selasa – Kamis, 19, 20, 21 Januari 2027</p>
+                    </div>
+
+                    <div class="divider-gold"></div>
+
+                    <div class="event-item">
+                        <h3>Waktu Akad Nikah</h3>
+                        <p>Kamis, 21 Januari 2027<br>Pukul 10.00 WIB – Selesai</p>
+                    </div>
+
+                    <div class="divider-gold"></div>
+
+                    <div class="event-item">
+                        <h3>Lokasi Acara</h3>
+                        <p>
+                            <strong>Rumah Mempelai Laki-laki</strong><br>
+                            Banjarsari, Kebunan, RT 01 RW 02,<br>
+                            Selatan SD N 1 Banjarsari
+                        </p>
+                    </div>
+
+                    <div class="qr-wrapper">
+                        <img
+                            src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://www.google.com/maps/search/?api=1%26query=SD+N+1+Banjarsari+Kebunan"
+                            alt="QR Code Lokasi SD N 1 Banjarsari"
+                            class="qr-img"
+                            loading="lazy"
+                        >
+                        <p class="qr-caption">Pindai QR atau klik tombol di bawah untuk petunjuk arah</p>
+                    </div>
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=SD+N+1+Banjarsari+Kebunan"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-gold"
+                    >
+                        Buka Google Maps
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP & UCAPAN -->
+        <section class="section rsvp-section reveal">
+            <div class="container">
+                <h2 class="section-title">Ucapan &amp; Doa Restu</h2>
+                <p class="section-subtitle">Kirimkan doa terbaik dan konfirmasi kehadiran Anda.</p>
+
+                <form id="rsvp-form" class="rsvp-form">
+                    <input type="text" id="sender-name" placeholder="Nama Anda" required>
+                    <select id="attendance" aria-label="Konfirmasi kehadiran" required>
+                        <option value="Hadir">Saya akan hadir</option>
+                        <option value="Tidak Hadir">Maaf, berhalangan hadir</option>
+                        <option value="Masih Ragu">Masih ragu</option>
+                    </select>
+                    <textarea id="wish-text" rows="3" placeholder="Tulis ucapan &amp; doa restu..." required></textarea>
+                    <select id="wa-target" aria-label="Kirim konfirmasi ke" required>
+                        <option value="uyun">Konfirmasi ke Uyun (088232824489)</option>
+                        <option value="sendi">Konfirmasi ke Sendi (081803920925)</option>
+                    </select>
+                    <button type="submit" class="btn-gold">Kirim Ucapan</button>
+                </form>
+
+                <div id="wishes-list" class="wishes-list" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- AMPLOP DIGITAL / REKENING -->
+        <section class="section gift-section reveal">
+            <div class="container">
+                <h2 class="section-title">Wedding Gift</h2>
+                <p class="section-subtitle">
+                    Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Jika berkenan mengirimkan tanda kasih, dapat melalui rekening berikut:
+                </p>
+
+                <div class="gift-grid">
+                    <div class="gift-card">
+                        <p class="bank-label">Transfer Bank</p>
+                        <p class="account-number" id="rek-sendi">5836059031</p>
+                        <p class="account-holder">a.n. Sendi Tridayanti</p>
+                        <button type="button" class="btn-copy" data-target="rek-sendi">Salin Rekening</button>
+                    </div>
+
+                    <div class="gift-card">
+                        <p class="bank-label">Bank BRI</p>
+                        <p class="account-number" id="rek-uyun">203401010146532</p>
+                        <p class="account-holder">a.n. Nazir Wan Uyun</p>
+                        <button type="button" class="btn-copy" data-target="rek-uyun">Salin Rekening</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PENUTUP -->
+        <footer class="footer reveal">
+            <div class="container">
+                <p class="closing-text">Atas kehadiran dan doa restunya, kami ucapkan terima kasih.</p>
+                <p class="salam">Wassalamu'alaikum Wr. Wb.</p>
+
+                <div class="divider-gold"></div>
+
+                <p class="turut-title">Turut Mengundang Segenap Keluarga:</p>
+                <p class="family-list">
+                    Keluarga Bpk. Slamet Martoyo<br>
+                    Keluarga Bpk. Ardiyanto
+                </p>
+
+                <h2 class="footer-couple">Uyun &amp; Sendi</h2>
+                <p class="copyright">21 . 01 . 2027</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
